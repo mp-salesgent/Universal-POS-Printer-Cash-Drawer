@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Universal POS Printer & Cash Drawer</title>
+    <meta
+      name="description"
+      content="Plug-and-play receipt printer and cash drawer integration for React web POS — supports Wi-Fi, USB, Bluetooth (Epson, STAR, Generic ESC/POS)"
+    />
+
+    <!--
+      Epson ePOS SDK (Wi-Fi / Wi-Fi HTTPS mode)
+      ─────────────────────────────────────────────────────────────────────────
+      Uncomment ONE of the lines below to use the Epson ePOS SDK.
+
+      Option A — Official Epson CDN (check latest version at https://download.epson-biz.com/):
+        <script src="https://cdn.epson-biz.com/modules/sd/epson-epos-sdk/2.27.0/epos-2.27.0.js"></script>
+
+      Option B — Self-hosted (copy the JS file to /public/epson-epos.js):
+        <script src="/epson-epos.js"></script>
+
+      If you are NOT using an Epson Wi-Fi printer, you can leave this commented out.
+      ─────────────────────────────────────────────────────────────────────────
+    -->
+    <!-- <script src="https://cdn.epson-biz.com/modules/sd/epson-epos-sdk/2.27.0/epos-2.27.0.js"></script> -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
